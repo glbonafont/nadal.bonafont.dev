@@ -6,7 +6,8 @@
   "lang": "ca",
   "genre": "Villancico tradicional",
   "duration": 114,
-  "src": "A Betlem me'n vull anar.mp3"
+  "src": "audio/001.mp3",
+  "original": "A Betlem me'n vull anar.mp3"
  },
  {
   "id": 2,
@@ -15,7 +16,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 228,
-  "src": "AMBAUKA - La màgia del Nadal (amb Cavalcada Molins de Rei) - videolyrics.mp3"
+  "src": "audio/002.mp3",
+  "original": "AMBAUKA - La màgia del Nadal (amb Cavalcada Molins de Rei) - videolyrics.mp3"
  },
  {
   "id": 3,
@@ -24,7 +26,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 215,
-  "src": "Alessia Cara - Make It To Christmas.mp3"
+  "src": "audio/003.mp3",
+  "original": "Alessia Cara - Make It To Christmas.mp3"
  },
  {
   "id": 4,
@@ -33,7 +36,8 @@
   "lang": "en",
   "genre": "Clásicos y jazz",
   "duration": 151,
-  "src": "Andy Williams - It's the Most Wonderful Time of the Year (Official Music Video).mp3"
+  "src": "audio/004.mp3",
+  "original": "Andy Williams - It's the Most Wonderful Time of the Year (Official Music Video).mp3"
  },
  {
   "id": 5,
@@ -42,7 +46,8 @@
   "lang": "ca",
   "genre": "Folk y rumba",
   "duration": 172,
-  "src": "Aquí és nadal i estic content! - La Pegatina (videoclip oficial).mp3"
+  "src": "audio/005.mp3",
+  "original": "Aquí és nadal i estic content! - La Pegatina (videoclip oficial).mp3"
  },
  {
   "id": 6,
@@ -51,7 +56,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 340,
-  "src": "Ariana Grande - Santa Tell Me (Official Video).mp3"
+  "src": "audio/006.mp3",
+  "original": "Ariana Grande - Santa Tell Me (Official Video).mp3"
  },
  {
   "id": 7,
@@ -60,7 +66,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 174,
-  "src": "Ava Max - Christmas Without You (Official Video).mp3"
+  "src": "audio/007.mp3",
+  "original": "Ava Max - Christmas Without You (Official Video).mp3"
  },
  {
   "id": 8,
@@ -69,7 +76,8 @@
   "lang": "en",
   "genre": "Rock and roll",
   "duration": 130,
-  "src": "Bobby Helms - Jingle Bell Rock.mp3"
+  "src": "audio/008.mp3",
+  "original": "Bobby Helms - Jingle Bell Rock.mp3"
  },
  {
   "id": 9,
@@ -78,7 +86,8 @@
   "lang": "en",
   "genre": "Rock and roll",
   "duration": 129,
-  "src": "Brenda Lee - Rockin' Around The Christmas Tree (Official Music Video).mp3"
+  "src": "audio/009.mp3",
+  "original": "Brenda Lee - Rockin' Around The Christmas Tree (Official Music Video).mp3"
  },
  {
   "id": 10,
@@ -87,7 +96,8 @@
   "lang": "en",
   "genre": "Rock",
   "duration": 268,
-  "src": "Bruce Springsteen - Santa Claus Is Comin' To Town (Official Audio).mp3"
+  "src": "audio/010.mp3",
+  "original": "Bruce Springsteen - Santa Claus Is Comin' To Town (Official Audio).mp3"
  },
  {
   "id": 11,
@@ -96,7 +106,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 70,
-  "src": "Caga, tió - Fa La La.mp3"
+  "src": "audio/011.mp3",
+  "original": "Caga, tió - Fa La La.mp3"
  },
  {
   "id": 12,
@@ -105,7 +116,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 345,
-  "src": "Cançó de Nadal - Antoni Tolmos feat. Andrea Menal.mp3"
+  "src": "audio/012.mp3",
+  "original": "Cançó de Nadal - Antoni Tolmos feat. Andrea Menal.mp3"
  },
  {
   "id": 13,
@@ -114,7 +126,8 @@
   "lang": "en",
   "genre": "Instrumental y B.S.O.",
   "duration": 85,
-  "src": "Carol of the Bells (From ＂Home Alone＂ Soundtrack).mp3"
+  "src": "audio/013.mp3",
+  "original": "Carol of the Bells (From ＂Home Alone＂ Soundtrack).mp3"
  },
  {
   "id": 14,
@@ -123,7 +136,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 270,
-  "src": "Coldplay - Christmas Lights (Official Video).mp3"
+  "src": "audio/014.mp3",
+  "original": "Coldplay - Christmas Lights (Official Video).mp3"
  },
  {
   "id": 15,
@@ -132,7 +146,8 @@
   "lang": "es",
   "genre": "Pop",
   "duration": 214,
-  "src": "David Bisbal - Blanca Navidad (White Christmas).mp3"
+  "src": "audio/015.mp3",
+  "original": "David Bisbal - Blanca Navidad (White Christmas).mp3"
  },
  {
   "id": 16,
@@ -141,7 +156,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 173,
-  "src": "David Bisbal - El Burrito Sabanero (video oficial).mp3"
+  "src": "audio/016.mp3",
+  "original": "David Bisbal - El Burrito Sabanero (video oficial).mp3"
  },
  {
   "id": 17,
@@ -150,7 +166,8 @@
   "lang": "es",
   "genre": "Pop",
   "duration": 137,
-  "src": "David Bisbal - Jingle Bell Rock.mp3"
+  "src": "audio/017.mp3",
+  "original": "David Bisbal - Jingle Bell Rock.mp3"
  },
  {
   "id": 18,
@@ -159,7 +176,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 203,
-  "src": "David Bisbal - Los Peces En El Río.mp3"
+  "src": "audio/018.mp3",
+  "original": "David Bisbal - Los Peces En El Río.mp3"
  },
  {
   "id": 19,
@@ -168,7 +186,8 @@
   "lang": "es",
   "genre": "Pop",
   "duration": 163,
-  "src": "David Bisbal - Navidad Junto A Ti.mp3"
+  "src": "audio/019.mp3",
+  "original": "David Bisbal - Navidad Junto A Ti.mp3"
  },
  {
   "id": 20,
@@ -177,7 +196,8 @@
   "lang": "es",
   "genre": "Pop",
   "duration": 273,
-  "src": "David Bisbal - Santa La Noche.mp3"
+  "src": "audio/020.mp3",
+  "original": "David Bisbal - Santa La Noche.mp3"
  },
  {
   "id": 21,
@@ -186,7 +206,8 @@
   "lang": "es",
   "genre": "Pop",
   "duration": 258,
-  "src": "David Bisbal - Siempre Te Recordaré (Always On My Mind).mp3"
+  "src": "audio/021.mp3",
+  "original": "David Bisbal - Siempre Te Recordaré (Always On My Mind).mp3"
  },
  {
   "id": 22,
@@ -195,7 +216,8 @@
   "lang": "es",
   "genre": "Pop",
   "duration": 184,
-  "src": "David Bisbal - Te Deseo Muy Felices Fiestas (Have Yourself A Merry Little Christmas).mp3"
+  "src": "audio/022.mp3",
+  "original": "David Bisbal - Te Deseo Muy Felices Fiestas (Have Yourself A Merry Little Christmas).mp3"
  },
  {
   "id": 23,
@@ -204,7 +226,8 @@
   "lang": "es",
   "genre": "Pop",
   "duration": 223,
-  "src": "David Bisbal - Todo Es Posible En Navidad.mp3"
+  "src": "audio/023.mp3",
+  "original": "David Bisbal - Todo Es Posible En Navidad.mp3"
  },
  {
   "id": 24,
@@ -213,7 +236,8 @@
   "lang": "en",
   "genre": "Clásicos y jazz",
   "duration": 116,
-  "src": "Dean Martin - Let It Snow! Let It Snow! Let It Snow! (Official Video).mp3"
+  "src": "audio/024.mp3",
+  "original": "Dean Martin - Let It Snow! Let It Snow! Let It Snow! (Official Video).mp3"
  },
  {
   "id": 25,
@@ -222,7 +246,8 @@
   "lang": "en",
   "genre": "Rock",
   "duration": 240,
-  "src": "Driving Home for Christmas.mp3"
+  "src": "audio/025.mp3",
+  "original": "Driving Home for Christmas.mp3"
  },
  {
   "id": 26,
@@ -231,7 +256,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 121,
-  "src": "EL DIMONI ESCUAT ｜ Cançons de Nadal ｜ Nadales per a nens ｜ Nadales infantils divertides en Català ｜.mp3"
+  "src": "audio/026.mp3",
+  "original": "EL DIMONI ESCUAT ｜ Cançons de Nadal ｜ Nadales per a nens ｜ Nadales infantils divertides en Català ｜.mp3"
  },
  {
   "id": 27,
@@ -240,7 +266,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 110,
-  "src": "EL NOI DE LA MARE ｜ Cançons de Nadal ｜ Nadales per a nens ｜ Nadales infantils divertides en Català.mp3"
+  "src": "audio/027.mp3",
+  "original": "EL NOI DE LA MARE ｜ Cançons de Nadal ｜ Nadales per a nens ｜ Nadales infantils divertides en Català.mp3"
  },
  {
   "id": 28,
@@ -249,7 +276,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 209,
-  "src": "Ed Sheeran & Elton John - Merry Christmas [Official Video].mp3"
+  "src": "audio/028.mp3",
+  "original": "Ed Sheeran & Elton John - Merry Christmas [Official Video].mp3"
  },
  {
   "id": 29,
@@ -258,7 +286,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 143,
-  "src": "El Pot Petit - Tió de Nadal.mp3"
+  "src": "audio/029.mp3",
+  "original": "El Pot Petit - Tió de Nadal.mp3"
  },
  {
   "id": 30,
@@ -267,7 +296,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 150,
-  "src": "Els Atrapasomnis - Avui és Nadal (videoclip oficial de la cançó).mp3"
+  "src": "audio/030.mp3",
+  "original": "Els Atrapasomnis - Avui és Nadal (videoclip oficial de la cançó).mp3"
  },
  {
   "id": 31,
@@ -276,7 +306,8 @@
   "lang": "en",
   "genre": "Rock and roll",
   "duration": 131,
-  "src": "Elvis Presley - Blue Christmas (Official Audio).mp3"
+  "src": "audio/031.mp3",
+  "original": "Elvis Presley - Blue Christmas (Official Audio).mp3"
  },
  {
   "id": 32,
@@ -285,7 +316,8 @@
   "lang": "ca",
   "genre": "Villancico tradicional",
   "duration": 89,
-  "src": "Fum, Fum, Fum ＂El 25 de Desembre＂ (amb Música i Lletra) - Coral El Virolet.mp3"
+  "src": "audio/032.mp3",
+  "original": "Fum, Fum, Fum ＂El 25 de Desembre＂ (amb Música i Lletra) - Coral El Virolet.mp3"
  },
  {
   "id": 33,
@@ -294,7 +326,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 183,
-  "src": "Gwen Stefani - You Make It Feel Like Christmas (Official Music Video) ft. Blake Shelton.mp3"
+  "src": "audio/033.mp3",
+  "original": "Gwen Stefani - You Make It Feel Like Christmas (Official Music Video) ft. Blake Shelton.mp3"
  },
  {
   "id": 34,
@@ -303,7 +336,8 @@
   "lang": "en",
   "genre": "Clásicos y jazz",
   "duration": 185,
-  "src": "Have Yourself a Merry Little Christmas (Voice).mp3"
+  "src": "audio/034.mp3",
+  "original": "Have Yourself a Merry Little Christmas (Voice).mp3"
  },
  {
   "id": 35,
@@ -312,7 +346,8 @@
   "lang": "en",
   "genre": "Instrumental y B.S.O.",
   "duration": 221,
-  "src": "Here It Is Christmastime (From ＂The Guardians of the Galaxy Holiday Special＂).mp3"
+  "src": "audio/035.mp3",
+  "original": "Here It Is Christmastime (From ＂The Guardians of the Galaxy Holiday Special＂).mp3"
  },
  {
   "id": 36,
@@ -321,7 +356,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 229,
-  "src": "Himne del Patge Faruk.mp3"
+  "src": "audio/036.mp3",
+  "original": "Himne del Patge Faruk.mp3"
  },
  {
   "id": 37,
@@ -330,7 +366,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 202,
-  "src": "Jonas Brothers - Like It's Christmas (Official Lyric Video).mp3"
+  "src": "audio/037.mp3",
+  "original": "Jonas Brothers - Like It's Christmas (Official Lyric Video).mp3"
  },
  {
   "id": 38,
@@ -339,7 +376,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 232,
-  "src": "Jordi Ninus - Viu el Nadal (Lyric Video Oficial).mp3"
+  "src": "audio/038.mp3",
+  "original": "Jordi Ninus - Viu el Nadal (Lyric Video Oficial).mp3"
  },
  {
   "id": 39,
@@ -348,7 +386,8 @@
   "lang": "en",
   "genre": "Clásicos y jazz",
   "duration": 243,
-  "src": "Laufey - Santa Baby (Official Music Video).mp3"
+  "src": "audio/039.mp3",
+  "original": "Laufey - Santa Baby (Official Music Video).mp3"
  },
  {
   "id": 40,
@@ -357,7 +396,8 @@
   "lang": "en",
   "genre": "Instrumental y B.S.O.",
   "duration": 186,
-  "src": "Lindsey Stirling - Carol of the Bells (Official Music Video).mp3"
+  "src": "audio/040.mp3",
+  "original": "Lindsey Stirling - Carol of the Bells (Official Music Video).mp3"
  },
  {
   "id": 41,
@@ -366,7 +406,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 237,
-  "src": "MACEDÒNIA ＂TORNA A SER NADAL＂.mp3"
+  "src": "audio/041.mp3",
+  "original": "MACEDÒNIA ＂TORNA A SER NADAL＂.mp3"
  },
  {
   "id": 42,
@@ -375,7 +416,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 179,
-  "src": "Manolo Escobar - Pastoras y Pastores.mp3"
+  "src": "audio/042.mp3",
+  "original": "Manolo Escobar - Pastoras y Pastores.mp3"
  },
  {
   "id": 43,
@@ -384,7 +426,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 179,
-  "src": "Manolo Escobar - Villancicos/01 - Manolo Escobar - Pastoras y Pastores.mp3"
+  "src": "audio/043.mp3",
+  "original": "01 - Manolo Escobar - Pastoras y Pastores.mp3"
  },
  {
   "id": 44,
@@ -393,7 +436,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 150,
-  "src": "Manolo Escobar - Villancicos/02 - Manolo Escobar - Ay del Chiquirritin.mp3"
+  "src": "audio/044.mp3",
+  "original": "02 - Manolo Escobar - Ay del Chiquirritin.mp3"
  },
  {
   "id": 45,
@@ -402,7 +446,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 159,
-  "src": "Manolo Escobar - Villancicos/03 - Manolo Escobar - Sal Mirandillo.mp3"
+  "src": "audio/045.mp3",
+  "original": "03 - Manolo Escobar - Sal Mirandillo.mp3"
  },
  {
   "id": 46,
@@ -411,7 +456,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 164,
-  "src": "Manolo Escobar - Villancicos/04 - Manolo Escobar - Rin Rin.mp3"
+  "src": "audio/046.mp3",
+  "original": "04 - Manolo Escobar - Rin Rin.mp3"
  },
  {
   "id": 47,
@@ -420,7 +466,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 149,
-  "src": "Manolo Escobar - Villancicos/05 - Manolo Escobar - Pastores a Belén.mp3"
+  "src": "audio/047.mp3",
+  "original": "05 - Manolo Escobar - Pastores a Belén.mp3"
  },
  {
   "id": 48,
@@ -429,7 +476,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 159,
-  "src": "Manolo Escobar - Villancicos/06 - Manolo Escobar - Fum Fum Fum.mp3"
+  "src": "audio/048.mp3",
+  "original": "06 - Manolo Escobar - Fum Fum Fum.mp3"
  },
  {
   "id": 49,
@@ -438,7 +486,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 197,
-  "src": "Manolo Escobar - Villancicos/07 - Manolo Escobar - El Pequeño Tamborilero.mp3"
+  "src": "audio/049.mp3",
+  "original": "07 - Manolo Escobar - El Pequeño Tamborilero.mp3"
  },
  {
   "id": 50,
@@ -447,7 +496,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 163,
-  "src": "Manolo Escobar - Villancicos/08 - Manolo Escobar - Arre Borriquito.mp3"
+  "src": "audio/050.mp3",
+  "original": "08 - Manolo Escobar - Arre Borriquito.mp3"
  },
  {
   "id": 51,
@@ -456,7 +506,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 196,
-  "src": "Manolo Escobar - Villancicos/09 - Manolo Escobar - Noche de Paz.mp3"
+  "src": "audio/051.mp3",
+  "original": "09 - Manolo Escobar - Noche de Paz.mp3"
  },
  {
   "id": 52,
@@ -465,7 +516,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 170,
-  "src": "Manolo Escobar - Villancicos/10 - Manolo Escobar - Villancico de Campanillero.mp3"
+  "src": "audio/052.mp3",
+  "original": "10 - Manolo Escobar - Villancico de Campanillero.mp3"
  },
  {
   "id": 53,
@@ -474,7 +526,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 145,
-  "src": "Manolo Escobar - Villancicos/11 - Manolo Escobar - Los Peces en el Rio.mp3"
+  "src": "audio/053.mp3",
+  "original": "11 - Manolo Escobar - Los Peces en el Rio.mp3"
  },
  {
   "id": 54,
@@ -483,7 +536,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 204,
-  "src": "Manolo Escobar - Villancicos/12 - Manolo Escobar - Quien Podra Cantar.mp3"
+  "src": "audio/054.mp3",
+  "original": "12 - Manolo Escobar - Quien Podra Cantar.mp3"
  },
  {
   "id": 55,
@@ -492,7 +546,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 165,
-  "src": "Manolo Escobar - Villancicos/13 - Manolo Escobar - Ay Manolito.mp3"
+  "src": "audio/055.mp3",
+  "original": "13 - Manolo Escobar - Ay Manolito.mp3"
  },
  {
   "id": 56,
@@ -501,7 +556,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 175,
-  "src": "Manolo Escobar - Villancicos/14 - Manolo Escobar - Pampanito Verde.mp3"
+  "src": "audio/056.mp3",
+  "original": "14 - Manolo Escobar - Pampanito Verde.mp3"
  },
  {
   "id": 57,
@@ -510,7 +566,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 151,
-  "src": "Manolo Escobar - Villancicos/15 - Manolo Escobar - Ande la Marimorena.mp3"
+  "src": "audio/057.mp3",
+  "original": "15 - Manolo Escobar - Ande la Marimorena.mp3"
  },
  {
   "id": 58,
@@ -519,7 +576,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 191,
-  "src": "Manolo Escobar - Villancicos/16 - Manolo Escobar - Las Barbas de San Jose.mp3"
+  "src": "audio/058.mp3",
+  "original": "16 - Manolo Escobar - Las Barbas de San Jose.mp3"
  },
  {
   "id": 59,
@@ -528,7 +586,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 152,
-  "src": "Manolo Escobar - Villancicos/17 - Manolo Escobar - Gatatumba Tumba Tumba.mp3"
+  "src": "audio/059.mp3",
+  "original": "17 - Manolo Escobar - Gatatumba Tumba Tumba.mp3"
  },
  {
   "id": 60,
@@ -537,7 +596,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 171,
-  "src": "Manolo Escobar - Villancicos/18 - Manolo Escobar - Yo Vengo del Monte.mp3"
+  "src": "audio/060.mp3",
+  "original": "18 - Manolo Escobar - Yo Vengo del Monte.mp3"
  },
  {
   "id": 61,
@@ -546,7 +606,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 183,
-  "src": "Manolo Escobar - Villancicos/19 - Manolo Escobar - Pastores Venid.mp3"
+  "src": "audio/061.mp3",
+  "original": "19 - Manolo Escobar - Pastores Venid.mp3"
  },
  {
   "id": 62,
@@ -555,7 +616,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 144,
-  "src": "Manolo Escobar - Villancicos/20 - Manolo Escobar - Ya Viene la Vieja.mp3"
+  "src": "audio/062.mp3",
+  "original": "20 - Manolo Escobar - Ya Viene la Vieja.mp3"
  },
  {
   "id": 63,
@@ -564,7 +626,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 164,
-  "src": "Manolo Escobar - Villancicos/21 - Manolo Escobar - Arre Borriquito.mp3"
+  "src": "audio/063.mp3",
+  "original": "21 - Manolo Escobar - Arre Borriquito.mp3"
  },
  {
   "id": 64,
@@ -573,7 +636,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 150,
-  "src": "Manolo Escobar - Villancicos/22 - Manolo Escobar - Palmas De Rey.mp3"
+  "src": "audio/064.mp3",
+  "original": "22 - Manolo Escobar - Palmas De Rey.mp3"
  },
  {
   "id": 65,
@@ -582,7 +646,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 176,
-  "src": "Manolo Escobar - Villancicos/23 - Manolo Escobar - Gran Caridad.mp3"
+  "src": "audio/065.mp3",
+  "original": "23 - Manolo Escobar - Gran Caridad.mp3"
  },
  {
   "id": 66,
@@ -591,7 +656,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 159,
-  "src": "Manolo Escobar - Villancicos/24 - Manolo Escobar - Milagro en Belén.mp3"
+  "src": "audio/066.mp3",
+  "original": "24 - Manolo Escobar - Milagro en Belén.mp3"
  },
  {
   "id": 67,
@@ -600,7 +666,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 189,
-  "src": "Manolo Escobar - Villancicos/25 - Manolo Escobar - Rio De Amor.mp3"
+  "src": "audio/067.mp3",
+  "original": "25 - Manolo Escobar - Rio De Amor.mp3"
  },
  {
   "id": 68,
@@ -609,7 +676,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 148,
-  "src": "Manolo Escobar - Villancicos/26 - Manolo Escobar - Ande La Marimorena.mp3"
+  "src": "audio/068.mp3",
+  "original": "26 - Manolo Escobar - Ande La Marimorena.mp3"
  },
  {
   "id": 69,
@@ -618,7 +686,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 178,
-  "src": "Manolo Escobar - Villancicos/27 - Manolo Escobar - Pastores Venid.mp3"
+  "src": "audio/069.mp3",
+  "original": "27 - Manolo Escobar - Pastores Venid.mp3"
  },
  {
   "id": 70,
@@ -627,7 +696,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 160,
-  "src": "Manolo Escobar - Villancicos/28 - Manolo Escobar - Ale Pun Catapun!.mp3"
+  "src": "audio/070.mp3",
+  "original": "28 - Manolo Escobar - Ale Pun Catapun!.mp3"
  },
  {
   "id": 71,
@@ -636,7 +706,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 165,
-  "src": "Manolo Escobar - Villancicos/29 - Manolo Escobar - Yo Vengo Del Monte.mp3"
+  "src": "audio/071.mp3",
+  "original": "29 - Manolo Escobar - Yo Vengo Del Monte.mp3"
  },
  {
   "id": 72,
@@ -645,7 +716,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 192,
-  "src": "Manolo Escobar - Villancicos/30 - Manolo Escobar - Noche De Paz.mp3"
+  "src": "audio/072.mp3",
+  "original": "30 - Manolo Escobar - Noche De Paz.mp3"
  },
  {
   "id": 73,
@@ -654,7 +726,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 161,
-  "src": "Manolo Escobar - Villancicos/31 - Manolo Escobar - Ay, Manolito!.mp3"
+  "src": "audio/073.mp3",
+  "original": "31 - Manolo Escobar - Ay, Manolito!.mp3"
  },
  {
   "id": 74,
@@ -663,7 +736,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 123,
-  "src": "Manolo Escobar - Villancicos/32 - Manolo Escobar - Tan Tan De Los Reyes.mp3"
+  "src": "audio/074.mp3",
+  "original": "32 - Manolo Escobar - Tan Tan De Los Reyes.mp3"
  },
  {
   "id": 75,
@@ -672,7 +746,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 211,
-  "src": "Manolo Escobar - Villancicos/33 - Manolo Escobar - Dime, Niño ¿de Quien Eres？.mp3"
+  "src": "audio/075.mp3",
+  "original": "33 - Manolo Escobar - Dime, Niño ¿de Quien Eres？.mp3"
  },
  {
   "id": 76,
@@ -681,7 +756,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 149,
-  "src": "Manolo Escobar - Villancicos/34 - Manolo Escobar - Gatatumba, Tumba, Tumba.mp3"
+  "src": "audio/076.mp3",
+  "original": "34 - Manolo Escobar - Gatatumba, Tumba, Tumba.mp3"
  },
  {
   "id": 77,
@@ -690,7 +766,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 189,
-  "src": "Manolo Escobar - Villancicos/35 - Manolo Escobar - El Pequeño Tamborilero.mp3"
+  "src": "audio/077.mp3",
+  "original": "35 - Manolo Escobar - El Pequeño Tamborilero.mp3"
  },
  {
   "id": 78,
@@ -699,7 +776,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 163,
-  "src": "Manolo Escobar - Villancicos/36 - Manolo Escobar - Vamos Pastores.mp3"
+  "src": "audio/078.mp3",
+  "original": "36 - Manolo Escobar - Vamos Pastores.mp3"
  },
  {
   "id": 79,
@@ -708,7 +786,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 206,
-  "src": "Manolo Escobar - Villancicos/37 - Manolo Escobar - Para El Niño Todo.mp3"
+  "src": "audio/079.mp3",
+  "original": "37 - Manolo Escobar - Para El Niño Todo.mp3"
  },
  {
   "id": 80,
@@ -717,7 +796,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 151,
-  "src": "Manolo Escobar - Villancicos/38 - Manolo Escobar - Palmas de Rey.mp3"
+  "src": "audio/080.mp3",
+  "original": "38 - Manolo Escobar - Palmas de Rey.mp3"
  },
  {
   "id": 81,
@@ -726,7 +806,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 162,
-  "src": "Manolo Escobar - Villancicos/39 - Manolo Escobar - Milagro en Belen.mp3"
+  "src": "audio/081.mp3",
+  "original": "39 - Manolo Escobar - Milagro en Belen.mp3"
  },
  {
   "id": 82,
@@ -735,7 +816,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 179,
-  "src": "Manolo Escobar - Villancicos/40 - Manolo Escobar - Gran Caridad.mp3"
+  "src": "audio/082.mp3",
+  "original": "40 - Manolo Escobar - Gran Caridad.mp3"
  },
  {
   "id": 83,
@@ -744,7 +826,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 192,
-  "src": "Manolo Escobar - Villancicos/41 - Manolo Escobar - Rio de Amor.mp3"
+  "src": "audio/083.mp3",
+  "original": "41 - Manolo Escobar - Rio de Amor.mp3"
  },
  {
   "id": 84,
@@ -753,7 +836,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 210,
-  "src": "Manolo Escobar - Villancicos/42 - Manolo Escobar - Para el Niño Todo.mp3"
+  "src": "audio/084.mp3",
+  "original": "42 - Manolo Escobar - Para el Niño Todo.mp3"
  },
  {
   "id": 85,
@@ -762,7 +846,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 164,
-  "src": "Manolo Escobar - Villancicos/43 - Manolo Escobar - Vamos Pastores.mp3"
+  "src": "audio/085.mp3",
+  "original": "43 - Manolo Escobar - Vamos Pastores.mp3"
  },
  {
   "id": 86,
@@ -771,7 +856,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 196,
-  "src": "Manolo Escobar - Villancicos/44 - Manolo Escobar - Noche de Milagros.mp3"
+  "src": "audio/086.mp3",
+  "original": "44 - Manolo Escobar - Noche de Milagros.mp3"
  },
  {
   "id": 87,
@@ -780,7 +866,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 122,
-  "src": "Manolo Escobar - Villancicos/45 - Manolo Escobar - Y Me Hablaba de Dios.mp3"
+  "src": "audio/087.mp3",
+  "original": "45 - Manolo Escobar - Y Me Hablaba de Dios.mp3"
  },
  {
   "id": 88,
@@ -789,7 +876,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 188,
-  "src": "Manolo Escobar - Villancicos/46 - Manolo Escobar - Campana Sobre Campana.mp3"
+  "src": "audio/088.mp3",
+  "original": "46 - Manolo Escobar - Campana Sobre Campana.mp3"
  },
  {
   "id": 89,
@@ -798,7 +886,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 216,
-  "src": "Manolo Escobar - Villancicos/47 - Manolo Escobar - Dime Niño ¿de Quien Eres？.mp3"
+  "src": "audio/089.mp3",
+  "original": "47 - Manolo Escobar - Dime Niño ¿de Quien Eres？.mp3"
  },
  {
   "id": 90,
@@ -807,7 +896,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 157,
-  "src": "Manolo Escobar - Villancicos/48 - Manolo Escobar - Pampanito Verde.mp3"
+  "src": "audio/090.mp3",
+  "original": "48 - Manolo Escobar - Pampanito Verde.mp3"
  },
  {
   "id": 91,
@@ -816,7 +906,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 133,
-  "src": "Manolo Escobar - Villancicos/49 - Manolo Escobar - Ya No Hay Caridad.mp3"
+  "src": "audio/091.mp3",
+  "original": "49 - Manolo Escobar - Ya No Hay Caridad.mp3"
  },
  {
   "id": 92,
@@ -825,7 +916,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 169,
-  "src": "Manolo Escobar - Villancicos/50 - Manolo Escobar - A Belen a Belen.mp3"
+  "src": "audio/092.mp3",
+  "original": "50 - Manolo Escobar - A Belen a Belen.mp3"
  },
  {
   "id": 93,
@@ -834,7 +926,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 141,
-  "src": "Manolo Escobar - Villancicos/51 - Manolo Escobar - Villancicos del Militar.mp3"
+  "src": "audio/093.mp3",
+  "original": "51 - Manolo Escobar - Villancicos del Militar.mp3"
  },
  {
   "id": 94,
@@ -843,7 +936,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 134,
-  "src": "Manolo Escobar - Villancicos/52 - Manolo Escobar - Divina Sonrisa.mp3"
+  "src": "audio/094.mp3",
+  "original": "52 - Manolo Escobar - Divina Sonrisa.mp3"
  },
  {
   "id": 95,
@@ -852,7 +946,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 126,
-  "src": "Manolo Escobar - Villancicos/53 - Manolo Escobar - Con Guitarra Zambomba Y Palillos.mp3"
+  "src": "audio/095.mp3",
+  "original": "53 - Manolo Escobar - Con Guitarra Zambomba Y Palillos.mp3"
  },
  {
   "id": 96,
@@ -861,7 +956,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 149,
-  "src": "Manolo Escobar - Villancicos/54 - Manolo Escobar - Pastores A Belen.mp3"
+  "src": "audio/096.mp3",
+  "original": "54 - Manolo Escobar - Pastores A Belen.mp3"
  },
  {
   "id": 97,
@@ -870,7 +966,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 154,
-  "src": "Manolo Escobar - Villancicos/55 - Manolo Escobar - Sal Mirandillo.mp3"
+  "src": "audio/097.mp3",
+  "original": "55 - Manolo Escobar - Sal Mirandillo.mp3"
  },
  {
   "id": 98,
@@ -879,7 +976,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 140,
-  "src": "Manolo Escobar - Villancicos/56 - Manolo Escobar - Los Pastorcillos Van Y Van.mp3"
+  "src": "audio/098.mp3",
+  "original": "56 - Manolo Escobar - Los Pastorcillos Van Y Van.mp3"
  },
  {
   "id": 99,
@@ -888,7 +986,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 140,
-  "src": "Manolo Escobar - Villancicos/57 - Manolo Escobar - Ya Viene La Vieja.mp3"
+  "src": "audio/099.mp3",
+  "original": "57 - Manolo Escobar - Ya Viene La Vieja.mp3"
  },
  {
   "id": 100,
@@ -897,7 +996,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 188,
-  "src": "Manolo Escobar - Villancicos/58 - Manolo Escobar - Las Barbas De San Jose.mp3"
+  "src": "audio/100.mp3",
+  "original": "58 - Manolo Escobar - Las Barbas De San Jose.mp3"
  },
  {
   "id": 101,
@@ -906,7 +1006,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 144,
-  "src": "Manolo Escobar - Villancicos/59 - Manolo Escobar - Que Niño Tan Lindo.mp3"
+  "src": "audio/101.mp3",
+  "original": "59 - Manolo Escobar - Que Niño Tan Lindo.mp3"
  },
  {
   "id": 102,
@@ -915,7 +1016,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 161,
-  "src": "Manolo Escobar - Villancicos/60 - Manolo Escobar - Pastores En Vela.mp3"
+  "src": "audio/102.mp3",
+  "original": "60 - Manolo Escobar - Pastores En Vela.mp3"
  },
  {
   "id": 103,
@@ -924,7 +1026,8 @@
   "lang": "es",
   "genre": "Villancico tradicional",
   "duration": 185,
-  "src": "Manolo Escobar ＂Campana sobre campana＂.mp3"
+  "src": "audio/103.mp3",
+  "original": "Manolo Escobar ＂Campana sobre campana＂.mp3"
  },
  {
   "id": 104,
@@ -933,7 +1036,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 243,
-  "src": "Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition).mp3"
+  "src": "audio/104.mp3",
+  "original": "Mariah Carey - All I Want for Christmas Is You (Make My Wish Come True Edition).mp3"
  },
  {
   "id": 105,
@@ -942,7 +1046,8 @@
   "lang": "en",
   "genre": "Clásicos y jazz",
   "duration": 208,
-  "src": "Michael Bublé - It's Beginning to Look a Lot Like Christmas (Official Music Video).mp3"
+  "src": "audio/105.mp3",
+  "original": "Michael Bublé - It's Beginning to Look a Lot Like Christmas (Official Music Video).mp3"
  },
  {
   "id": 106,
@@ -951,7 +1056,8 @@
   "lang": "es",
   "genre": "Clásicos y jazz",
   "duration": 265,
-  "src": "Michael Bublé - Mis Deseos ⧸ Feliz Navidad (ft. Thalia) (Official Audio) [HD].mp3"
+  "src": "audio/106.mp3",
+  "original": "Michael Bublé - Mis Deseos ⧸ Feliz Navidad (ft. Thalia) (Official Audio) [HD].mp3"
  },
  {
   "id": 107,
@@ -960,7 +1066,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 168,
-  "src": "Miki Núñez, Escolania de Montserrat - Bon Nadal (La guerra ha acabat) (Official).mp3"
+  "src": "audio/107.mp3",
+  "original": "Miki Núñez, Escolania de Montserrat - Bon Nadal (La guerra ha acabat) (Official).mp3"
  },
  {
   "id": 108,
@@ -969,7 +1076,8 @@
   "lang": "en",
   "genre": "Clásicos y jazz",
   "duration": 305,
-  "src": "Old Classic Christmas Songs 🎄 Vintage Christmas Radio ｜ Timeless Holiday Memories.mp3"
+  "src": "audio/108.mp3",
+  "original": "Old Classic Christmas Songs 🎄 Vintage Christmas Radio ｜ Timeless Holiday Memories.mp3"
  },
  {
   "id": 109,
@@ -978,7 +1086,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 189,
-  "src": "Oxigen - És Nadal (na, na, na) (Videoclip Oficial).mp3"
+  "src": "audio/109.mp3",
+  "original": "Oxigen - És Nadal (na, na, na) (Videoclip Oficial).mp3"
  },
  {
   "id": 110,
@@ -987,7 +1096,8 @@
   "lang": "ca",
   "genre": "Infantil",
   "duration": 91,
-  "src": "PAÍS DE XAUXA. DIMONI PELUT.mp3"
+  "src": "audio/110.mp3",
+  "original": "PAÍS DE XAUXA. DIMONI PELUT.mp3"
  },
  {
   "id": 111,
@@ -996,7 +1106,8 @@
   "lang": "ca",
   "genre": "Folk y rumba",
   "duration": 216,
-  "src": "PER NOSALTRES I ELS DE DALT - JOAN DAUSÀ.mp3"
+  "src": "audio/111.mp3",
+  "original": "PER NOSALTRES I ELS DE DALT - JOAN DAUSÀ.mp3"
  },
  {
   "id": 112,
@@ -1005,7 +1116,8 @@
   "lang": "ca",
   "genre": "Villancico tradicional",
   "duration": 201,
-  "src": "Pastorets de la Muntanya.mp3"
+  "src": "audio/112.mp3",
+  "original": "Pastorets de la Muntanya.mp3"
  },
  {
   "id": 113,
@@ -1014,7 +1126,8 @@
   "lang": "en",
   "genre": "Rock",
   "duration": 226,
-  "src": "Paul McCartney - Wonderful Christmastime.mp3"
+  "src": "audio/113.mp3",
+  "original": "Paul McCartney - Wonderful Christmastime.mp3"
  },
  {
   "id": 114,
@@ -1023,7 +1136,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 305,
-  "src": "Pentatonix - Hallelujah (Official Video).mp3"
+  "src": "audio/114.mp3",
+  "original": "Pentatonix - Hallelujah (Official Video).mp3"
  },
  {
   "id": 115,
@@ -1032,7 +1146,8 @@
   "lang": "ca",
   "genre": "Villancico tradicional",
   "duration": 291,
-  "src": "Quan Somrius - Col.lectiva d'altres Cançons de Nadal 5.mp3"
+  "src": "audio/115.mp3",
+  "original": "Quan Somrius - Col.lectiva d'altres Cançons de Nadal 5.mp3"
  },
  {
   "id": 116,
@@ -1041,7 +1156,8 @@
   "lang": "ca",
   "genre": "Villancico tradicional",
   "duration": 257,
-  "src": "Quan Somrius- Altres cançons de nadal.mp3"
+  "src": "audio/116.mp3",
+  "original": "Quan Somrius- Altres cançons de nadal.mp3"
  },
  {
   "id": 117,
@@ -1050,7 +1166,8 @@
   "lang": "ca",
   "genre": "Folk y rumba",
   "duration": 271,
-  "src": "SI ENS VEIESSIS · Nadala de JOAN DAUSÀ amb SARA PI.mp3"
+  "src": "audio/117.mp3",
+  "original": "SI ENS VEIESSIS · Nadala de JOAN DAUSÀ amb SARA PI.mp3"
  },
  {
   "id": 118,
@@ -1059,7 +1176,8 @@
   "lang": "en",
   "genre": "Rock and roll",
   "duration": 221,
-  "src": "Shakin' Stevens - Merry Christmas Everyone (Snow is Falling) (Official 4K Video).mp3"
+  "src": "audio/118.mp3",
+  "original": "Shakin' Stevens - Merry Christmas Everyone (Snow is Falling) (Official 4K Video).mp3"
  },
  {
   "id": 119,
@@ -1068,7 +1186,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 209,
-  "src": "Sia - Santa's Coming For Us.mp3"
+  "src": "audio/119.mp3",
+  "original": "Sia - Santa's Coming For Us.mp3"
  },
  {
   "id": 120,
@@ -1077,7 +1196,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 172,
-  "src": "Sia - Snowman [Official Video].mp3"
+  "src": "audio/120.mp3",
+  "original": "Sia - Snowman [Official Video].mp3"
  },
  {
   "id": 121,
@@ -1086,7 +1206,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 165,
-  "src": "Siderland - Menys mal que ja és Nadal.mp3"
+  "src": "audio/121.mp3",
+  "original": "Siderland - Menys mal que ja és Nadal.mp3"
  },
  {
   "id": 122,
@@ -1095,7 +1216,8 @@
   "lang": "en",
   "genre": "Remix",
   "duration": 70,
-  "src": "Sleigh Ride (Indian Christmas Remix).mp3"
+  "src": "audio/122.mp3",
+  "original": "Sleigh Ride (Indian Christmas Remix).mp3"
  },
  {
   "id": 123,
@@ -1104,7 +1226,8 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 225,
-  "src": "Taylor Swift - Christmas Tree Farm.mp3"
+  "src": "audio/123.mp3",
+  "original": "Taylor Swift - Christmas Tree Farm.mp3"
  },
  {
   "id": 124,
@@ -1113,7 +1236,8 @@
   "lang": "en",
   "genre": "Clásicos y jazz",
   "duration": 182,
-  "src": "The Ronettes - Sleigh Ride (Official Music Video).mp3"
+  "src": "audio/124.mp3",
+  "original": "The Ronettes - Sleigh Ride (Official Music Video).mp3"
  },
  {
   "id": 125,
@@ -1122,7 +1246,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 165,
-  "src": "The Tyets - La Millor Època de l'Any (Videoclip Oficial).mp3"
+  "src": "audio/125.mp3",
+  "original": "The Tyets - La Millor Època de l'Any (Videoclip Oficial).mp3"
  },
  {
   "id": 126,
@@ -1131,7 +1256,8 @@
   "lang": "ca",
   "genre": "Pop",
   "duration": 182,
-  "src": "Un Nadal per a Tothom.mp3"
+  "src": "audio/126.mp3",
+  "original": "Un Nadal per a Tothom.mp3"
  },
  {
   "id": 127,
@@ -1140,6 +1266,7 @@
   "lang": "en",
   "genre": "Pop",
   "duration": 278,
-  "src": "Wham! - Last Christmas (Official Video).mp3"
+  "src": "audio/127.mp3",
+  "original": "Wham! - Last Christmas (Official Video).mp3"
  }
 ]
