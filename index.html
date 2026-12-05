@@ -2,7 +2,8 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#121212">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai, notranslate, nocache">
 <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="bingbot" content="noindex, nofollow, noarchive, nosnippet">
@@ -124,29 +125,60 @@ input[type=range]:hover::-moz-range-progress{background:var(--accent)}
   .cols,.row{grid-template-columns:40px minmax(0,1fr) 150px 56px}
   .cols .genre-h,.row .genre{display:none}
 }
+.topbar{display:none}
+@media (hover:none){
+  input[type=range]::-webkit-slider-thumb{opacity:1}
+  input[type=range]::-moz-range-thumb{opacity:1}
+}
 @media (max-width:760px){
-  body{overflow:auto}
-  .app{grid-template-columns:1fr;grid-template-rows:auto auto;height:auto;min-height:100vh;padding:0 0 calc(var(--player-h) + 70px)}
+  :root{--pm:104px}
+  html,body{height:auto}
+  body{overflow:auto;overscroll-behavior-y:none;-webkit-tap-highlight-color:transparent}
+  button,.row,.chip{touch-action:manipulation}
+  .app{display:block;height:auto;min-height:100dvh;padding:0 0 calc(var(--pm) + env(safe-area-inset-bottom))}
   .side{display:none}
-  .main{border-radius:0;overflow:visible}
+  .main{border-radius:0;overflow:visible;background:var(--panel)}
   .scroll{overflow:visible}
-  .mobile-filters{display:block;padding:8px 16px 4px;background:var(--panel)}
-  .mobile-filters .group{margin-bottom:12px}
-  .mobile-filters .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
-  .hero{padding:32px 16px 16px;gap:16px}
-  .hero .art{width:90px;height:140px}
-  .toolbar{padding:12px 16px;top:0}
-  .search{width:auto;flex:1}
+  .topbar{display:flex;align-items:center;justify-content:center;position:absolute;top:0;left:0;right:0;z-index:2;padding-top:env(safe-area-inset-top)}
+  .topbar img{height:52px;width:auto;display:block}
+  .hero{padding:calc(52px + env(safe-area-inset-top)) 16px 18px;gap:14px;align-items:flex-end}
+  .hero .art{width:84px;height:130px}
+  .hero h1{font-size:clamp(30px,10vw,44px);margin:4px 0 8px}
+  .hero p{font-size:11px}
+  .mobile-filters{display:block;padding:12px 0 2px;background:var(--panel)}
+  .mobile-filters .group{margin-bottom:10px}
+  .mobile-filters .chips{flex-wrap:nowrap;overflow-x:auto;padding:0 16px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .mobile-filters .chips::-webkit-scrollbar{display:none}
+  .chip{min-height:38px;padding:0 15px;font-size:14px;display:inline-flex;align-items:center;flex:none}
+  .toolbar{padding:10px 16px;gap:6px;top:0}
+  .play-big{width:50px;height:50px;font-size:22px;flex:none}
+  .tool{font-size:26px;padding:9px}
+  .search{width:auto;flex:1;height:44px;margin-left:6px}
+  .search input{font-size:16px}
   .cols{display:none}
-  .row{grid-template-columns:32px minmax(0,1fr) 48px;padding:0 8px;gap:10px}
+  .list{padding:0 6px 16px}
+  .row{grid-template-columns:34px minmax(0,1fr) 44px;height:64px;padding:0 10px;gap:10px;border-radius:8px}
+  .row:active{background:var(--hover)}
   .row .lang,.row .genre{display:none}
-  .list{padding:0 8px}
-  .player{position:fixed;left:0;right:0;bottom:0;height:auto;grid-template-columns:1fr;gap:6px;padding:8px 12px 10px;background:#0a0a0a;border-top:1px solid var(--line);z-index:20}
-  .now .cover{width:40px;height:40px;font-size:20px}
+  .row .n .pl{display:none!important}
+  .row:hover .n span{display:block}
+  .row.cur:hover .n span{display:none}
+  .row .tt b{font-size:15px}
+  .cover{width:44px;height:44px}
+  .player{position:fixed;left:0;right:0;bottom:0;height:auto;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"now ctrl" "seek seek";gap:2px 10px;padding:8px 14px calc(8px + env(safe-area-inset-bottom));background:rgba(10,10,10,.97);backdrop-filter:blur(12px);border-top:1px solid var(--line);z-index:20}
+  .now{grid-area:now}
+  .center{display:contents}
+  .ctrls{grid-area:ctrl;gap:4px}
+  .ctrls #shuffleBtn2,.ctrls #repeatBtn2{display:none}
+  .ctrls .skip{font-size:28px;padding:8px}
+  .play{width:46px;height:46px;font-size:22px}
+  .seek{grid-area:seek;gap:8px}
+  .seek input{height:24px}
+  .now .cover{width:46px;height:46px;font-size:22px}
   .vol{display:none}
-  .center{gap:2px}
-  .ctrls{gap:16px}
-  .now{order:1}.center{order:2}
+}
+@media (max-width:380px){
+  .hero .art{width:64px;height:100px}
 }
 </style>
 </head>
@@ -161,11 +193,12 @@ input[type=range]:hover::-moz-range-progress{background:var(--accent)}
 
   <main class="main">
     <div class="scroll" id="scroll">
+      <div class="topbar"><img src="img/logo.png" alt="Nadalify"></div>
       <section class="hero">
         <div class="art"><img src="img/cover.webp" alt="Papá Noel"></div>
         <div>
           <p>Playlist</p>
-          <h1>Villancicos y canciones de Navidad</h1>
+          <h1>Bon Nadal 2026</h1>
           <div class="sub" id="heroSub"></div>
         </div>
       </section>
@@ -292,7 +325,7 @@ function renderList(){
 function esc(t){ return t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 $("list").addEventListener("dblclick",e=>{ const r=e.target.closest(".row"); if(r) playFromView(+r.dataset.id); });
 $("list").addEventListener("click",e=>{ const r=e.target.closest(".row"); if(!r) return;
-  if(matchMedia("(hover:none)").matches || e.target.closest(".pl")) playFromView(+r.dataset.id); });
+  if(matchMedia("(hover:none), (max-width:760px)").matches || e.target.closest(".pl")) playFromView(+r.dataset.id); });
 
 /* ---------- queue ---------- */
 function buildQueue(startId){
