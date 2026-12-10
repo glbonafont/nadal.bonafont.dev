@@ -1268,5 +1268,185 @@
   "duration": 278,
   "src": "127.mp3",
   "original": "Wham! - Last Christmas (Official Video).mp3"
+ },
+ {
+  "id": 128,
+  "title": "El Noi de la Mare",
+  "artist": "Cantaclàssic",
+  "lang": "ca",
+  "genre": "Infantil",
+  "duration": 127,
+  "src": "128.mp3",
+  "original": "youtube:9bK35Uv_7DI"
+ },
+ {
+  "id": 129,
+  "title": "El vint-i-cinc de desembre",
+  "artist": "Cantaclàssic",
+  "lang": "ca",
+  "genre": "Infantil",
+  "duration": 90,
+  "src": "129.mp3",
+  "original": "youtube:aCyoVry-WLI"
+ },
+ {
+  "id": 130,
+  "title": "El desembre congelat",
+  "artist": "Cantaclàssic",
+  "lang": "ca",
+  "genre": "Infantil",
+  "duration": 156,
+  "src": "130.mp3",
+  "original": "youtube:H0lsOjc43N4"
+ },
+ {
+  "id": 131,
+  "title": "Les dotze van tocant",
+  "artist": "Cantaclàssic",
+  "lang": "ca",
+  "genre": "Infantil",
+  "duration": 178,
+  "src": "131.mp3",
+  "original": "youtube:IOkWX93sfrs"
+ },
+ {
+  "id": 132,
+  "title": "Santa nit",
+  "artist": "Cantaclàssic",
+  "lang": "ca",
+  "genre": "Infantil",
+  "duration": 298,
+  "src": "132.mp3",
+  "original": "youtube:xQGRzrj1qlA"
+ },
+ {
+  "id": 133,
+  "title": "Somewhere in My Memory (Main Title, Home Alone)",
+  "artist": "John Williams",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 294,
+  "src": "133.mp3",
+  "original": "youtube:b27DylO-ucw"
+ },
+ {
+  "id": 134,
+  "title": "Mom Returns and Finale (Home Alone)",
+  "artist": "John Williams",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 260,
+  "src": "134.mp3",
+  "original": "youtube:syScvtM0Ov8"
+ },
+ {
+  "id": 135,
+  "title": "O Holy Night (Home Alone)",
+  "artist": "John Williams",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 168,
+  "src": "135.mp3",
+  "original": "youtube:TW1lHKDhWKc"
+ },
+ {
+  "id": 136,
+  "title": "We Wish You a Merry Christmas / End Title (Home Alone)",
+  "artist": "John Williams",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 255,
+  "src": "136.mp3",
+  "original": "youtube:bIIJaBrDWco"
+ },
+ {
+  "id": 137,
+  "title": "Christmas Is All Around (Love Actually)",
+  "artist": "Love Actually",
+  "lang": "en",
+  "genre": "Pop",
+  "duration": 185,
+  "src": "137.mp3",
+  "original": "youtube:ciAsltEpCkw"
+ },
+ {
+  "id": 138,
+  "title": "Somewhere in My Memory (Home Alone)",
+  "artist": "John Williams",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 200,
+  "src": "138.mp3",
+  "original": "youtube:5kHH6LJpEbQ"
+ },
+ {
+  "id": 139,
+  "title": "When Christmas Comes to Town",
+  "artist": "Matthew Hall",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 246,
+  "src": "139.mp3",
+  "original": "youtube:c5S2ae4YVmA"
+ },
+ {
+  "id": 140,
+  "title": "Walking in the Air (The Snowman)",
+  "artist": "Varios",
+  "lang": "en",
+  "genre": "Clásicos y jazz",
+  "duration": 228,
+  "src": "140.mp3",
+  "original": "youtube:Hde-KGQoLko"
+ },
+ {
+  "id": 141,
+  "title": "End Title",
+  "artist": "Danny Elfman",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 305,
+  "src": "141.mp3",
+  "original": "youtube:Q-gUAwtUqCU"
+ },
+ {
+  "id": 142,
+  "title": "Let It Go (Frozen)",
+  "artist": "Idina Menzel",
+  "lang": "en",
+  "genre": "Instrumental y B.S.O.",
+  "duration": 225,
+  "src": "142.mp3",
+  "original": "youtube:YVVTZgwYwVo"
+ },
+ {
+  "id": 143,
+  "title": "White Christmas (Holiday Inn)",
+  "artist": "Bing Crosby",
+  "lang": "en",
+  "genre": "Clásicos y jazz",
+  "duration": 181,
+  "src": "143.mp3",
+  "original": "youtube:GJ36gbGlm8Y"
+ },
+ {
+  "id": 144,
+  "title": "Els Reis de l'Orient",
+  "artist": "Laura Dansa Medina",
+  "lang": "ca",
+  "genre": "Villancico tradicional",
+  "duration": 166,
+  "src": "144.mp3",
+  "original": "youtube:C2hWS_BoAUU"
+ },
+ {
+  "id": 145,
+  "title": "Dimoni pelut",
+  "artist": "Noemí López",
+  "lang": "ca",
+  "genre": "Infantil",
+  "duration": 147,
+  "src": "145.mp3",
+  "original": "youtube:4pk4eNiCeeM"
  }
 ]
