@@ -585,7 +585,13 @@ $("mute").onclick=()=>setVol(audio.volume>0?0:lastVol||0.8);
 
 /* ---------- modo video a pantalla completa ---------- */
 const stage=$("stage");
-const VIDEOS=["videos/v1.mp4","videos/v2.mp4","videos/v3.mp4","videos/v4.mp4"];
+const VIDEOS=[
+  {src:"videos/v1.mp4"},
+  {src:"videos/v2.mp4",pos:"center top"},   // encuadre arriba
+  {src:"videos/v3.mp4"},
+  {src:"videos/v4.mp4"},
+  {src:"videos/v5.mp4"}
+];
 const VIDEO_MS=30000, FADE_MS=1800;        // cada video en bucle ~30 s, luego transicion
 const vids=[$("vidA"),$("vidB")];
 let vFront=0, vIdx=-1, vTimer=null, vSwap=0;
@@ -594,7 +600,7 @@ function showVideo(i){
   const token=++vSwap;
   vIdx=(i+VIDEOS.length)%VIDEOS.length;
   const back=vids[1-vFront], front=vids[vFront];
-  back.muted=true; back.loop=true; back.src=VIDEOS[vIdx]; back.currentTime=0;
+  back.muted=true; back.loop=true; back.src=VIDEOS[vIdx].src; back.style.objectPosition=VIDEOS[vIdx].pos||"center center"; back.currentTime=0;
   let done=false;
   const go=()=>{
     if(done||token!==vSwap) return; done=true;
