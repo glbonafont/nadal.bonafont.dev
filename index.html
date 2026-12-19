@@ -180,15 +180,114 @@ input[type=range]:hover::-moz-range-progress{background:var(--accent)}
 @media (max-width:380px){
   .hero .art{width:64px;height:100px}
 }
+
+/* ---- focus (mando / teclado) ---- */
+.row{outline:none}
+.row:focus-visible,.chip:focus-visible,button:focus-visible,.search:focus-within{outline:3px solid var(--accent);outline-offset:-3px}
+.chip:focus-visible,.pill:focus-visible{outline-offset:2px}
+.row:focus-visible{border-radius:8px}
+
+/* ---- botones nuevos de la barra ---- */
+.pill{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:999px;background:var(--hover);font-weight:600;font-size:13px;white-space:nowrap;flex:none;transition:background .15s}
+.pill svg{font-size:20px}
+.pill:hover{background:#333}
+.pill.on{background:#fff;color:#000}
+.pill.accent{background:var(--accent);color:#000}
+.toolbar{flex-wrap:wrap;row-gap:10px}
+
+/* ---- barra de edicion de lista ---- */
+.editbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 28px 10px;padding:12px 16px;border-radius:12px;background:#1f2a22;border:1px solid #2f4a37}
+.editbar[hidden]{display:none}
+.editbar b{margin-right:auto;font-weight:600}
+.editbar button{height:36px;padding:0 14px;border-radius:999px;background:var(--hover);font-weight:600;font-size:13px;white-space:nowrap}
+.editbar button:hover{background:#333}
+.editbar button.primary{background:var(--accent);color:#000}
+.list .chk{display:none;width:22px;height:22px;border-radius:50%;border:2px solid #777;place-items:center;color:#000;font-size:14px;font-weight:900}
+.list.edit .row .n span,.list.edit .row .n .eq,.list.edit .row .n .pl{display:none!important}
+.list.edit .chk{display:grid}
+.list.edit .row{cursor:pointer}
+.list.edit .row.sel .chk{background:var(--accent);border-color:var(--accent)}
+.list.edit .row.sel .chk::after{content:"✓"}
+.list.edit .row.sel{background:rgba(30,215,96,.10)}
+
+/* ---- modo video a pantalla completa ---- */
+.stage{position:fixed;inset:0;z-index:100;background:#000;display:none;overflow:hidden;cursor:none;user-select:none;-webkit-user-select:none}
+.stage.open{display:block}
+.stage.ui{cursor:default}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.stage .shade{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;background:linear-gradient(0deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 72%,rgba(0,0,0,.5) 100%)}
+.stage.ui .shade{opacity:1}
+.stage .info{position:absolute;left:4vw;right:4vw;bottom:5vh;display:flex;align-items:center;gap:2vw;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.stage.ui .info{opacity:1;transform:none}
+.stage .scover{width:clamp(56px,8vw,128px);height:clamp(56px,8vw,128px);border-radius:10px;flex:none;display:grid;place-items:center;font-size:clamp(28px,4vw,60px);box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.stage .meta{min-width:0}
+.stage .meta small{display:block;color:#ddd;font-size:clamp(11px,1.2vw,16px);letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:4px}
+.stage .meta b{display:block;font-size:clamp(20px,3.4vw,52px);line-height:1.1;font-weight:800;letter-spacing:-.02em;text-shadow:0 2px 14px rgba(0,0,0,.6);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stage .meta span{display:block;color:#e6e6e6;font-size:clamp(14px,1.8vw,26px);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stage .sctrls{margin-left:auto;display:flex;align-items:center;gap:clamp(8px,1.4vw,22px);flex:none}
+.stage .sctrls button{width:clamp(44px,5vw,76px);height:clamp(44px,5vw,76px);border-radius:50%;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);display:grid;place-items:center;font-size:clamp(22px,2.6vw,38px);transition:background .15s,transform .1s}
+.stage .sctrls button:hover{background:rgba(255,255,255,.3)}
+.stage .sctrls button.big{background:#fff;color:#000;width:clamp(54px,6vw,92px);height:clamp(54px,6vw,92px)}
+.stage .close{position:absolute;top:3vh;right:3vw;width:48px;height:48px;border-radius:50%;background:rgba(0,0,0,.45);display:grid;place-items:center;font-size:26px;opacity:0;transition:opacity .5s}
+.stage.ui .close{opacity:1}
+.stage .hint{position:absolute;left:0;right:0;bottom:1.6vh;text-align:center;color:#ccc;font-size:clamp(10px,1.1vw,15px);opacity:0;transition:opacity .5s;pointer-events:none;padding:0 12px}
+.stage.ui .hint{opacity:.9}
+.stage .toast{position:absolute;top:5vh;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.65);padding:10px 22px;border-radius:999px;font-weight:700;font-size:clamp(14px,1.6vw,22px);opacity:0;transition:opacity .25s;pointer-events:none}
+.stage .toast.on{opacity:1}
+body.stage-open{overflow:hidden}
+
+/* ---- modo TV (mando a distancia) ---- */
+body.tv{font-size:18px}
+body.tv .app{grid-template-columns:360px 1fr;--player-h:112px}
+body.tv .brand img{height:80px}
+body.tv .chip{font-size:17px;padding:11px 20px}
+body.tv .group h3{font-size:14px}
+body.tv .reset,body.tv .tvtoggle{font-size:16px}
+body.tv .row{height:84px}
+body.tv .row .tt b{font-size:20px}
+body.tv .row .tt span,body.tv .row .lang,body.tv .row .genre,body.tv .row .dur{font-size:16px}
+body.tv .cover{width:56px;height:56px;font-size:26px}
+body.tv .pill{height:52px;font-size:17px;padding:0 22px}
+body.tv .tool{font-size:32px}
+body.tv .play-big{width:68px;height:68px}
+body.tv .search{height:52px;width:300px}
+body.tv .search input{font-size:17px}
+body.tv .play{width:54px;height:54px;font-size:26px}
+body.tv .ctrls .skip{font-size:32px}
+body.tv .now b{font-size:18px}
+body.tv .now span{font-size:15px}
+body.tv .row:focus,body.tv .chip:focus,body.tv button:focus{outline:4px solid var(--accent);outline-offset:-4px}
+body.tv .chip:focus,body.tv .pill:focus{outline-offset:3px}
+body.tv .row:focus{background:var(--hover)}
+body.tv .editbar button{height:48px;font-size:16px}
+.tvtoggle{color:var(--muted);font-size:13px;text-align:left;padding:8px 0;display:inline-flex;gap:8px;align-items:center}
+.tvtoggle:hover{color:#fff}
+.tvtoggle.on{color:var(--accent)}
+
+@media (max-width:760px){
+  .toolbar{position:static;flex-wrap:wrap}
+  .pill{padding:0;width:44px;justify-content:center}
+  .pill .lbl{display:none}
+  .search{flex:1 0 100%;order:9;margin:2px 0 0}
+  .editbar{margin:0 10px 8px}
+  .editbar b{flex:1 0 100%}
+  .stage .hint{display:none}
+  .stage .info{flex-wrap:wrap;justify-content:center;text-align:center;bottom:4vh}
+  .stage .meta{flex:1 0 100%;order:2}
+  .stage .scover{display:none}
+  .stage .sctrls{margin:0 auto;order:3}
+}
 </style>
 </head>
 <body>
 <div class="app" id="app">
   <aside class="side">
     <div class="brand"><img src="img/logo.png" alt="Nadalify"></div>
+    <div class="group"><h3>Colección</h3><div class="chips" id="flagChips"></div></div>
     <div class="group"><h3>Idioma</h3><div class="chips" id="langChips"></div></div>
     <div class="group"><h3>Género</h3><div class="chips" id="genreChips"></div></div>
     <button class="reset" id="resetBtn">Quitar filtros</button>
+    <button class="tvtoggle" id="tvToggle" title="Navegar con el mando a distancia">📺 Modo TV: <span id="tvState">no</span></button>
   </aside>
 
   <main class="main">
@@ -204,6 +303,7 @@ input[type=range]:hover::-moz-range-progress{background:var(--accent)}
       </section>
 
       <div class="mobile-filters">
+        <div class="group"><div class="chips" id="flagChipsM"></div></div>
         <div class="group"><div class="chips" id="langChipsM"></div></div>
         <div class="group"><div class="chips" id="genreChipsM"></div></div>
       </div>
@@ -212,7 +312,17 @@ input[type=range]:hover::-moz-range-progress{background:var(--accent)}
         <button class="play-big" id="playAll" aria-label="Reproducir"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>
         <button class="tool" id="shuffleBtn" aria-label="Aleatorio" title="Orden aleatorio"><svg viewBox="0 0 24 24"><path d="M10.59 9.17 5.41 4 4 5.41l5.17 5.17 1.42-1.41zM14.5 4l2.04 2.04L4 18.59 5.41 20 17.96 7.46 20 9.5V4h-5.5zm.33 9.41-1.41 1.41 3.13 3.13L14.5 20H20v-5.5l-2.04 2.04-3.13-3.13z"/></svg></button>
         <button class="tool" id="repeatBtn" aria-label="Repetir" title="Repetir"><svg viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg></button>
+        <button class="pill" id="listBtn" aria-label="Crear lista" title="Crear una lista con las canciones que quieras"><svg viewBox="0 0 24 24"><path d="M3 6h12v2H3zm0 4h12v2H3zm0 4h8v2H3zm13 3.17-2.59-2.59L12 16l4 4 7-7-1.41-1.41z"/></svg><span class="lbl">Crear lista</span></button>
+        <button class="pill accent" id="stageBtn" aria-label="Modo vídeo" title="Vídeo a pantalla completa con la música de fondo"><svg viewBox="0 0 24 24"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg><span class="lbl">Modo vídeo</span></button>
         <label class="search"><svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg><input id="q" type="search" placeholder="Buscar canción o artista" autocomplete="off"></label>
+      </div>
+
+      <div class="editbar" id="editbar" hidden>
+        <b id="editCount"></b>
+        <button id="selVisible">Añadir las visibles</button>
+        <button id="clearMine">Vaciar lista</button>
+        <button id="playMine" class="primary">▶ Reproducir mi lista</button>
+        <button id="doneEdit">Listo</button>
       </div>
 
       <div class="cols"><div class="r">#</div><div>Título</div><div>Idioma</div><div class="genre-h">Género</div><div class="r">Dur.</div></div>
@@ -241,6 +351,22 @@ input[type=range]:hover::-moz-range-progress{background:var(--accent)}
     </div>
   </footer>
 </div>
+<div class="stage" id="stage" aria-label="Vídeo a pantalla completa">
+  <video id="stageVideo" src="video.mp4" muted loop playsinline preload="auto" disablepictureinpicture></video>
+  <div class="shade"></div>
+  <button class="close" id="sClose" aria-label="Cerrar">✕</button>
+  <div class="toast" id="sToast"></div>
+  <div class="info">
+    <div class="scover" id="sCover">🎵</div>
+    <div class="meta"><small>Sonando ahora</small><b id="sTitle">—</b><span id="sArtist"></span></div>
+    <div class="sctrls">
+      <button id="sPrev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg></button>
+      <button id="sPlay" class="big" aria-label="Reproducir/Pausa"></button>
+      <button id="sNext" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg></button>
+    </div>
+  </div>
+  <div class="hint">◀ ▶ Cambiar canción &nbsp;·&nbsp; OK Pausa/Play &nbsp;·&nbsp; ▲ ▼ Volumen &nbsp;·&nbsp; Atrás Salir</div>
+</div>
 <audio id="audio" preload="metadata"></audio>
 
 <script>
@@ -259,7 +385,8 @@ const ICON = {
 const $ = id => document.getElementById(id);
 const audio = $("audio");
 let songs = [], view = [];            // view = filtered list
-let filters = {lang:new Set(), genre:new Set(), q:""};
+let filters = {lang:new Set(), genre:new Set(), q:"", noManolo:false, mine:false};
+let myList = new Set(), editMode = false, tvMode = false;
 let order = [];                       // ids in playback order (queue)
 let pos = -1, curId = null;
 let shuffle = false, repeat = 0;      // 0 off, 1 all, 2 one
@@ -270,13 +397,15 @@ function hue(id){ return (id*47)%360; }
 function coverStyle(s){ const h=hue(s.id); return `background:linear-gradient(135deg,hsl(${h} 55% 38%),hsl(${(h+50)%360} 60% 22%))`; }
 function srcUrl(p){ return p.split("/").map(encodeURIComponent).join("/"); }
 function norm(s){ return s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase(); }
-function save(){ try{ localStorage.setItem("nadal-player", JSON.stringify({lang:[...filters.lang],genre:[...filters.genre],shuffle,repeat,vol:audio.volume})); }catch(e){} }
+function save(){ try{ localStorage.setItem("nadal-player", JSON.stringify({lang:[...filters.lang],genre:[...filters.genre],noManolo:filters.noManolo,mine:filters.mine,list:[...myList],tv:tvMode,shuffle,repeat,vol:audio.volume})); }catch(e){} }
 function load(){ try{ return JSON.parse(localStorage.getItem("nadal-player")||"{}"); }catch(e){ return {}; } }
 
 /* ---------- filters ---------- */
 function matches(s, ignore){
   if(ignore!=="lang" && filters.lang.size && !filters.lang.has(s.lang)) return false;
   if(ignore!=="genre" && filters.genre.size && !filters.genre.has(s.genre)) return false;
+  if(ignore!=="noManolo" && filters.noManolo && /manolo escobar/i.test(s.artist)) return false;
+  if(ignore!=="mine" && filters.mine && !myList.has(s.id)) return false;
   if(filters.q){ const t=norm(s.title+" "+s.artist+" "+LANGS[s.lang]+" "+s.genre); if(!t.includes(norm(filters.q))) return false; }
   return true;
 }
@@ -287,16 +416,23 @@ function renderChips(){
     return `<button class="chip ${filters[kind].has(v)?"on":""}" data-kind="${kind}" data-v="${v}">${label(v)}<small>${n}</small></button>`;
   }).join("");
   const L = build(langs,"lang",v=>LANGS[v]), G = build(genres,"genre",v=>(GENRE_EMOJI[v]||"")+" "+v);
+  const flags=[["mine","⭐ Mi lista",myList.size],["noManolo","🚫 Sin Manolo Escobar",songs.filter(s=>matches(s,"noManolo")).length]];
+  const F=flags.map(([k,label,n])=>`<button class="chip ${filters[k]?"on":""}" data-kind="flag" data-v="${k}">${label}<small>${n}</small></button>`).join("");
+  $("flagChips").innerHTML=F; $("flagChipsM").innerHTML=F;
   $("langChips").innerHTML=L; $("langChipsM").innerHTML=L;
   $("genreChips").innerHTML=G; $("genreChipsM").innerHTML=G;
 }
 document.addEventListener("click",e=>{
   const c=e.target.closest(".chip"); if(!c) return;
-  const set=filters[c.dataset.kind], v=c.dataset.v;
-  set.has(v)?set.delete(v):set.add(v);
+  const kind=c.dataset.kind, v=c.dataset.v, inM=!!c.closest(".mobile-filters");
+  if(kind==="flag") filters[v]=!filters[v];
+  else { const set=filters[kind]; set.has(v)?set.delete(v):set.add(v); }
   applyFilters(); save();
+  // los botones se vuelven a dibujar: devolvemos el foco para poder seguir con el mando
+  const again=document.querySelector(`${inM?".mobile-filters":".side"} .chip[data-kind="${kind}"][data-v="${v}"]`);
+  if(again) again.focus({preventScroll:true});
 });
-$("resetBtn").onclick=()=>{ filters.lang.clear(); filters.genre.clear(); filters.q=""; $("q").value=""; applyFilters(); save(); };
+$("resetBtn").onclick=()=>{ filters.lang.clear(); filters.genre.clear(); filters.q=""; filters.noManolo=false; filters.mine=false; $("q").value=""; applyFilters(); save(); };
 $("q").addEventListener("input",e=>{ filters.q=e.target.value.trim(); applyFilters(); });
 
 function applyFilters(){
@@ -304,17 +440,21 @@ function applyFilters(){
   renderChips(); renderList();
   const total = view.reduce((a,s)=>a+s.duration,0);
   $("heroSub").textContent = `${view.length} canciones · ${Math.floor(total/3600)} h ${Math.round(total%3600/60)} min`
-    + ((filters.lang.size||filters.genre.size||filters.q)?" (filtrado)":"");
+    + ((filters.lang.size||filters.genre.size||filters.q||filters.noManolo||filters.mine)?" (filtrado)":"");
   // keep queue in sync with the filtered list, keeping the current song
   buildQueue(curId && view.some(s=>s.id===curId) ? curId : null);
 }
 
 /* ---------- list ---------- */
 function renderList(){
-  if(!view.length){ $("list").innerHTML='<div class="empty">No hay canciones con estos filtros.</div>'; return; }
+  $("list").classList.toggle("edit",editMode);
+  if(!view.length){
+    $("list").innerHTML = '<div class="empty">'+((filters.mine&&!myList.size)?'Tu lista está vacía. Pulsa «Crear lista» y marca las canciones que quieras.':'No hay canciones con estos filtros.')+'</div>';
+    return;
+  }
   $("list").innerHTML = view.map((s,i)=>`
-    <div class="row ${s.id===curId?"cur":""}" data-id="${s.id}">
-      <div class="n"><span>${i+1}</span><div class="eq"><i></i><i></i><i></i></div><div class="pl">${ICON.play}</div></div>
+    <div class="row ${s.id===curId?"cur":""} ${myList.has(s.id)?"sel":""}" data-id="${s.id}" tabindex="0">
+      <div class="n"><span>${i+1}</span><div class="eq"><i></i><i></i><i></i></div><div class="pl">${ICON.play}</div><div class="chk"></div></div>
       <div class="t"><div class="cover" style="${coverStyle(s)}">${GENRE_EMOJI[s.genre]||"🎵"}</div>
         <div class="tt"><b>${esc(s.title)}</b><span>${esc(s.artist)}</span></div></div>
       <div class="lang">${LANGS[s.lang]}</div>
@@ -323,9 +463,35 @@ function renderList(){
     </div>`).join("");
 }
 function esc(t){ return t.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
-$("list").addEventListener("dblclick",e=>{ const r=e.target.closest(".row"); if(r) playFromView(+r.dataset.id); });
+function toggleRowSel(r){
+  const id=+r.dataset.id; myList.has(id)?myList.delete(id):myList.add(id);
+  r.classList.toggle("sel",myList.has(id)); updateEditBar(); renderChips(); save();
+}
+$("list").addEventListener("dblclick",e=>{ if(editMode) return; const r=e.target.closest(".row"); if(r) playFromView(+r.dataset.id); });
 $("list").addEventListener("click",e=>{ const r=e.target.closest(".row"); if(!r) return;
-  if(matchMedia("(hover:none), (max-width:760px)").matches || e.target.closest(".pl")) playFromView(+r.dataset.id); });
+  if(editMode){ toggleRowSel(r); return; }
+  if(tvMode || matchMedia("(hover:none), (max-width:760px)").matches || e.target.closest(".pl")) playFromView(+r.dataset.id); });
+$("list").addEventListener("keydown",e=>{
+  const r=e.target.closest(".row"); if(!r || e.target!==r) return;
+  if(e.key==="Enter"){ e.preventDefault(); editMode?toggleRowSel(r):playFromView(+r.dataset.id); }
+});
+
+/* ---------- crear lista ---------- */
+function updateEditBar(){ $("editCount").textContent = myList.size ? `Mi lista: ${myList.size} ${myList.size===1?"canción":"canciones"} · toca las canciones para añadirlas o quitarlas` : "Toca las canciones que quieras añadir a tu lista"; }
+function setEdit(on){
+  editMode=on; $("editbar").hidden=!on; $("listBtn").classList.toggle("on",on);
+  $("listBtn").querySelector(".lbl").textContent = on ? "Terminar lista" : "Crear lista";
+  updateEditBar(); applyFilters();
+}
+$("listBtn").onclick=()=>setEdit(!editMode);
+$("doneEdit").onclick=()=>setEdit(false);
+$("selVisible").onclick=()=>{ view.forEach(s=>myList.add(s.id)); save(); updateEditBar(); renderChips(); renderList(); };
+$("clearMine").onclick=()=>{ if(!myList.size||!confirm("¿Vaciar tu lista?")) return; myList.clear(); save(); updateEditBar(); renderChips(); renderList(); };
+$("playMine").onclick=()=>{
+  if(!myList.size){ alert("Aún no has añadido ninguna canción a tu lista."); return; }
+  filters.mine=true; setEdit(false); save();
+  if(view.length) playFromView(view[0].id);
+};
 
 /* ---------- queue ---------- */
 function buildQueue(startId){
@@ -354,9 +520,9 @@ function next(auto){
   }
   pos=p; load_(order[pos]);
 }
-function prev(){
+function prev(force){
   if(!order.length) return;
-  if(audio.currentTime>3){ audio.currentTime=0; return; }
+  if(!force && audio.currentTime>3){ audio.currentTime=0; return; }
   pos=(pos-1+order.length)%order.length; load_(order[pos]);
 }
 function togglePlay(){
@@ -369,6 +535,9 @@ function updateNow(s){
   $("nowTitle").textContent=s.title; $("nowArtist").textContent=s.artist+" · "+LANGS[s.lang];
   const c=$("nowCover"); c.style.cssText=coverStyle(s); c.textContent=GENRE_EMOJI[s.genre]||"🎵";
   document.title=s.title+" · "+s.artist;
+  $("sTitle").textContent=s.title; $("sArtist").textContent=s.artist+" · "+LANGS[s.lang];
+  const sc=$("sCover"); sc.style.cssText=coverStyle(s); sc.textContent=GENRE_EMOJI[s.genre]||"🎵";
+  if(stageOpen()) stageUI();
   if("mediaSession" in navigator) navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:s.artist,album:"Nadal Player"});
 }
 function markCurrent(){
@@ -377,7 +546,7 @@ function markCurrent(){
 }
 function syncPlayState(){
   const p=!audio.paused;
-  $("play").innerHTML=p?ICON.pause:ICON.play;
+  $("play").innerHTML=p?ICON.pause:ICON.play; $("sPlay").innerHTML=p?ICON.pause:ICON.play;
   $("playAll").innerHTML=p?ICON.pause:ICON.play;
   $("app").classList.toggle("paused",!p);
 }
@@ -412,13 +581,108 @@ function setVol(v){ audio.volume=v; $("vol").value=v*100; setRange($("vol")); $(
 $("vol").addEventListener("input",e=>{ setVol(e.target.value/100); if(e.target.value>0) lastVol=e.target.value/100; save(); });
 $("mute").onclick=()=>setVol(audio.volume>0?0:lastVol||0.8);
 
+/* ---------- modo video a pantalla completa ---------- */
+const stage=$("stage"), sv=$("stageVideo");
+let uiTimer, toastTimer;
+function stageOpen(){ return stage.classList.contains("open"); }
+function stageUI(){ stage.classList.add("ui"); clearTimeout(uiTimer); uiTimer=setTimeout(()=>stage.classList.remove("ui"),4500); }
+function stageToast(t){ const el=$("sToast"); el.textContent=t; el.classList.add("on"); clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.classList.remove("on"),1400); }
+function openStage(){
+  stage.classList.add("open"); document.body.classList.add("stage-open");
+  sv.muted=true; sv.loop=true; sv.play().catch(()=>{});
+  try{ const r=stage.requestFullscreen||stage.webkitRequestFullscreen; if(r){ const p=r.call(stage); if(p&&p.catch) p.catch(()=>{}); } }catch(e){}
+  if(curId==null) togglePlay();                // si no suena nada, empezamos
+  stageUI();
+}
+function closeStage(){
+  stage.classList.remove("open","ui"); document.body.classList.remove("stage-open"); sv.pause();
+  try{ if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen(); }catch(e){}
+  const r=document.querySelector(".row.cur")||$("stageBtn"); if(r&&r.focus) r.focus({preventScroll:true});
+}
+document.addEventListener("fullscreenchange",()=>{ if(!document.fullscreenElement && stageOpen()) closeStage(); });
+$("stageBtn").onclick=openStage; $("sClose").onclick=closeStage;
+$("sPlay").onclick=togglePlay; $("sNext").onclick=()=>next(false); $("sPrev").onclick=()=>prev(true);
+["mousemove","touchstart","click"].forEach(ev=>stage.addEventListener(ev,stageUI,{passive:true}));
+function volStep(d){ const v=Math.max(0,Math.min(1,Math.round((audio.volume+d)*10)/10)); setVol(v); if(v>0) lastVol=v; save(); stageToast("Volumen "+Math.round(v*100)+"%"); }
+
+/* ---------- modo TV / mando a distancia ---------- */
+function setTV(on){ tvMode=on; document.body.classList.toggle("tv",on); $("tvState").textContent=on?"sí":"no"; $("tvToggle").classList.toggle("on",on); save(); }
+$("tvToggle").onclick=()=>{ setTV(!tvMode); if(tvMode){ const r=document.querySelector(".row.cur")||document.querySelector(".row"); if(r) r.focus(); } };
+
+function focusables(){
+  return [...document.querySelectorAll(".row, .chip, button, input, .reset")]
+    .filter(el=>!el.disabled && el.getClientRects().length>0 && !el.closest("[hidden]"));
+}
+function nav(dir){
+  const els=focusables(), cur=document.activeElement;
+  if(!cur || !els.includes(cur)){ const f=document.querySelector(".row.cur")||document.querySelector(".row")||els[0]; if(f){ f.focus({preventScroll:true}); f.scrollIntoView({block:"center"}); } return; }
+  // saltos entre zonas: lista <-> filtros laterales
+  const sideOn=getComputedStyle(document.querySelector(".side")).display!=="none";
+  if(sideOn && dir==="left" && cur.classList.contains("row")){
+    const t=document.querySelector(".side .chip.on")||document.querySelector(".side .chip"); if(t){ t.focus({preventScroll:true}); return; }
+  }
+  if(sideOn && dir==="right" && cur.closest(".side")){
+    const t=document.querySelector(".row.cur")||document.querySelector(".row"); if(t){ t.focus({preventScroll:true}); t.scrollIntoView({block:"center",behavior:"smooth"}); return; }
+  }
+  const a=cur.getBoundingClientRect(), cx=a.left+a.width/2, cy=a.top+a.height/2;
+  let best=null, bs=Infinity;
+  for(const el of els){
+    if(el===cur) continue;
+    const r=el.getBoundingClientRect(), dx=r.left+r.width/2-cx, dy=r.top+r.height/2-cy;
+    let prim, sec;
+    if(dir==="right"){ if(dx<=4) continue; prim=dx; sec=Math.abs(dy); }
+    else if(dir==="left"){ if(dx>=-4) continue; prim=-dx; sec=Math.abs(dy); }
+    else if(dir==="down"){ if(dy<=4) continue; prim=dy; sec=Math.abs(dx); }
+    else { if(dy>=-4) continue; prim=-dy; sec=Math.abs(dx); }
+    // preferimos lo que esta "en la misma fila/columna" (se solapa) antes que lo que queda en diagonal
+    const overlap = (dir==="left"||dir==="right") ? (r.top<a.bottom-2 && r.bottom>a.top+2) : (r.left<a.right-2 && r.right>a.left+2);
+    const sc = overlap ? prim+sec*0.5 : 100000+prim+sec*2.5;
+    if(sc<bs){ bs=sc; best=el; }
+  }
+  if(best){ best.focus({preventScroll:true}); best.scrollIntoView({block:"nearest",behavior:"smooth"}); }
+}
+
 document.addEventListener("keydown",e=>{
-  if(e.target.tagName==="INPUT" && e.target.type!=="range") return;
+  const k=e.key, kc=e.keyCode, inInput=e.target.tagName==="INPUT";
+  const dir={ArrowRight:"right",ArrowLeft:"left",ArrowDown:"down",ArrowUp:"up"}[k];
+
+  // teclas multimedia del mando (funcionan siempre)
+  if(k==="MediaTrackNext"||k==="ChannelUp"||kc===176||kc===427){ e.preventDefault(); next(false); return; }
+  if(k==="MediaTrackPrevious"||k==="ChannelDown"||kc===177||kc===428){ e.preventDefault(); prev(true); return; }
+  if(k==="MediaPlayPause"||kc===179){ e.preventDefault(); togglePlay(); return; }
+  if(k==="MediaPlay"||kc===415){ e.preventDefault(); audio.play().catch(()=>{}); return; }
+  if(k==="MediaPause"||k==="MediaStop"||kc===19||kc===413){ e.preventDefault(); audio.pause(); return; }
+  if(k==="MediaFastForward"||kc===417){ e.preventDefault(); audio.currentTime+=10; return; }
+  if(k==="MediaRewind"||kc===412){ e.preventDefault(); audio.currentTime-=10; return; }
+
+  // boton Atras / Escape
+  if(k==="Escape"||k==="GoBack"||k==="BrowserBack"||kc===10009||kc===461||(k==="Backspace"&&!inInput)){
+    if(stageOpen()){ e.preventDefault(); closeStage(); }
+    else if(editMode){ e.preventDefault(); setEdit(false); }
+    return;
+  }
+
+  // video a pantalla completa: el mando solo cambia cancion, pausa y volumen
+  if(stageOpen()){
+    stageUI();
+    if(dir==="right") next(false);
+    else if(dir==="left") prev(true);
+    else if(dir==="up") volStep(0.1);
+    else if(dir==="down") volStep(-0.1);
+    else if(k==="Enter"||e.code==="Space"||kc===13){ togglePlay(); stageToast(audio.paused?"⏸ Pausa":"▶ Reproduciendo"); }
+    else return;
+    e.preventDefault(); return;
+  }
+
+  if(inInput){ if(tvMode && (dir==="up"||dir==="down")){ e.preventDefault(); nav(dir); } return; }
+
+  if(tvMode && dir){ e.preventDefault(); nav(dir); return; }
+
   if(e.code==="Space"){ e.preventDefault(); togglePlay(); }
-  else if(e.code==="ArrowRight" && e.shiftKey) next(false);
-  else if(e.code==="ArrowLeft" && e.shiftKey) prev();
-  else if(e.code==="ArrowRight") audio.currentTime+=5;
-  else if(e.code==="ArrowLeft") audio.currentTime-=5;
+  else if(k==="ArrowRight" && e.shiftKey) next(false);
+  else if(k==="ArrowLeft" && e.shiftKey) prev(true);
+  else if(k==="ArrowRight") audio.currentTime+=5;
+  else if(k==="ArrowLeft") audio.currentTime-=5;
 });
 if("mediaSession" in navigator){
   navigator.mediaSession.setActionHandler("play",()=>audio.play());
@@ -432,6 +696,10 @@ fetch("songs.json").then(r=>r.json()).then(data=>{
   songs=data; songs.forEach(s=>byId[s.id]=s);
   const st=load();
   (st.lang||[]).forEach(v=>filters.lang.add(v)); (st.genre||[]).forEach(v=>filters.genre.add(v));
+  filters.noManolo=!!st.noManolo; (st.list||[]).forEach(id=>{ if(byId[id]) myList.add(id); });
+  filters.mine=!!st.mine && myList.size>0;
+  const isTV=/Tizen|Web0S|webOS|SMART-TV|SmartTV|HbbTV|VIDAA|NetCast|BRAVIA|AFTT|AFTM|AFTS|CrKey|Roku|Hisense|Android.*TV|GoogleTV/i.test(navigator.userAgent) || /[?&]tv=1/.test(location.search);
+  setTV(isTV || !!st.tv);
   shuffle=!!st.shuffle; repeat=st.repeat||0;
   lastVol = st.vol>0 ? st.vol : 0.8;
   setVol(st.vol??0.8); setRange($("seek"));
