@@ -214,7 +214,8 @@ input[type=range]:hover::-moz-range-progress{background:var(--accent)}
 .stage{position:fixed;inset:0;z-index:100;background:#000;display:none;overflow:hidden;cursor:none;user-select:none;-webkit-user-select:none}
 .stage.open{display:block}
 .stage.ui{cursor:default}
-.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;opacity:0;transition:opacity 1.8s ease-in-out}
+.stage video.on{opacity:1}
 .stage .shade{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s;background:linear-gradient(0deg,rgba(0,0,0,.82) 0%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 72%,rgba(0,0,0,.5) 100%)}
 .stage.ui .shade{opacity:1}
 .stage .info{position:absolute;left:4vw;right:4vw;bottom:5vh;display:flex;align-items:center;gap:2vw;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
@@ -352,7 +353,8 @@ body.tv .editbar button{height:48px;font-size:16px}
   </footer>
 </div>
 <div class="stage" id="stage" aria-label="Vídeo a pantalla completa">
-  <video id="stageVideo" src="video.mp4" muted loop playsinline preload="auto" disablepictureinpicture></video>
+  <video id="vidA" muted loop playsinline preload="auto" disablepictureinpicture></video>
+  <video id="vidB" muted loop playsinline preload="auto" disablepictureinpicture></video>
   <div class="shade"></div>
   <button class="close" id="sClose" aria-label="Cerrar">✕</button>
   <div class="toast" id="sToast"></div>
@@ -582,20 +584,42 @@ $("vol").addEventListener("input",e=>{ setVol(e.target.value/100); if(e.target.v
 $("mute").onclick=()=>setVol(audio.volume>0?0:lastVol||0.8);
 
 /* ---------- modo video a pantalla completa ---------- */
-const stage=$("stage"), sv=$("stageVideo");
+const stage=$("stage");
+const VIDEOS=["videos/v1.mp4","videos/v2.mp4","videos/v3.mp4","videos/v4.mp4"];
+const VIDEO_MS=30000, FADE_MS=1800;        // cada video en bucle ~30 s, luego transicion
+const vids=[$("vidA"),$("vidB")];
+let vFront=0, vIdx=-1, vTimer=null, vSwap=0;
+vids.forEach(v=>{ v.muted=true; v.defaultMuted=true; v.loop=true; });
+function showVideo(i){
+  const token=++vSwap;
+  vIdx=(i+VIDEOS.length)%VIDEOS.length;
+  const back=vids[1-vFront], front=vids[vFront];
+  back.muted=true; back.loop=true; back.src=VIDEOS[vIdx]; back.currentTime=0;
+  let done=false;
+  const go=()=>{
+    if(done||token!==vSwap) return; done=true;
+    back.classList.add("on");                       // fundido cruzado
+    if(front.classList.contains("on")){ front.classList.remove("on"); setTimeout(()=>{ if(token===vSwap) front.pause(); },FADE_MS+100); }
+    vFront=1-vFront;
+  };
+  back.play().then(go,go);
+  setTimeout(go,2500);                              // por si el navegador tarda
+  clearTimeout(vTimer); vTimer=setTimeout(()=>showVideo(vIdx+1),VIDEO_MS);
+}
+function stopVideos(){ vSwap++; clearTimeout(vTimer); vids.forEach(v=>{ v.pause(); v.classList.remove("on"); }); }
 let uiTimer, toastTimer;
 function stageOpen(){ return stage.classList.contains("open"); }
 function stageUI(){ stage.classList.add("ui"); clearTimeout(uiTimer); uiTimer=setTimeout(()=>stage.classList.remove("ui"),4500); }
 function stageToast(t){ const el=$("sToast"); el.textContent=t; el.classList.add("on"); clearTimeout(toastTimer); toastTimer=setTimeout(()=>el.classList.remove("on"),1400); }
 function openStage(){
   stage.classList.add("open"); document.body.classList.add("stage-open");
-  sv.muted=true; sv.loop=true; sv.play().catch(()=>{});
+  showVideo(vIdx<0?0:vIdx);
   try{ const r=stage.requestFullscreen||stage.webkitRequestFullscreen; if(r){ const p=r.call(stage); if(p&&p.catch) p.catch(()=>{}); } }catch(e){}
   if(curId==null) togglePlay();                // si no suena nada, empezamos
   stageUI();
 }
 function closeStage(){
-  stage.classList.remove("open","ui"); document.body.classList.remove("stage-open"); sv.pause();
+  stage.classList.remove("open","ui"); document.body.classList.remove("stage-open"); stopVideos();
   try{ if(document.fullscreenElement && document.exitFullscreen) document.exitFullscreen(); }catch(e){}
   const r=document.querySelector(".row.cur")||$("stageBtn"); if(r&&r.focus) r.focus({preventScroll:true});
 }
