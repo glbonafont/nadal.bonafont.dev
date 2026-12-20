@@ -353,8 +353,7 @@ body.tv .editbar button{height:48px;font-size:16px}
   </footer>
 </div>
 <div class="stage" id="stage" aria-label="Vídeo a pantalla completa">
-  <video id="vidA" muted loop playsinline preload="auto" disablepictureinpicture></video>
-  <video id="vidB" muted loop playsinline preload="auto" disablepictureinpicture></video>
+  <video id="vid" muted loop playsinline preload="auto" disablepictureinpicture></video>
   <div class="shade"></div>
   <button class="close" id="sClose" aria-label="Cerrar">✕</button>
   <div class="toast" id="sToast"></div>
@@ -592,27 +591,33 @@ const VIDEOS=[
   {src:"videos/v4.mp4"},
   {src:"videos/v5.mp4"}
 ];
-const VIDEO_MS=30000, FADE_MS=1800;        // cada video en bucle ~30 s, luego transicion
-const vids=[$("vidA"),$("vidB")];
-let vFront=0, vIdx=-1, vTimer=null, vSwap=0;
-vids.forEach(v=>{ v.muted=true; v.defaultMuted=true; v.loop=true; });
+const VIDEO_MS=30000, FADE_MS=1000;        // cada video en bucle ~30 s, luego transicion
+const vid=$("vid");                                // UN solo <video>: las teles solo tienen un decodificador
+let vIdx=-1, vTimer=null, vSwap=0;
+vid.muted=true; vid.defaultMuted=true; vid.loop=true;
 function showVideo(i){
   const token=++vSwap;
   vIdx=(i+VIDEOS.length)%VIDEOS.length;
-  const back=vids[1-vFront], front=vids[vFront];
-  back.muted=true; back.loop=true; back.src=VIDEOS[vIdx].src; back.style.objectPosition=VIDEOS[vIdx].pos||"center center"; back.currentTime=0;
-  let done=false;
-  const go=()=>{
-    if(done||token!==vSwap) return; done=true;
-    back.classList.add("on");                       // fundido cruzado
-    if(front.classList.contains("on")){ front.classList.remove("on"); setTimeout(()=>{ if(token===vSwap) front.pause(); },FADE_MS+100); }
-    vFront=1-vFront;
+  clearTimeout(vTimer);
+  const item=VIDEOS[vIdx];
+  const load=()=>{                                 // 2) con la pantalla ya en negro, cambiamos de video
+    if(token!==vSwap) return;
+    let done=false;
+    const fail=()=>{ if(done||token!==vSwap) return; done=true; showVideo(vIdx+1); };   // si no carga, saltamos al siguiente
+    const ok=()=>{ if(done||token!==vSwap) return; done=true; clearTimeout(wd); vid.removeEventListener("error",fail); vid.classList.add("on"); };   // 3) fundido de entrada
+    const wd=setTimeout(fail,8000);
+    vid.addEventListener("error",fail,{once:true});
+    vid.addEventListener("playing",ok,{once:true});
+    vid.style.objectPosition=item.pos||"center center";
+    vid.muted=true; vid.loop=true;
+    vid.src=item.src; vid.load();
+    const p=vid.play(); if(p&&p.catch) p.catch(()=>{});
+    vTimer=setTimeout(()=>showVideo(vIdx+1),VIDEO_MS);
   };
-  back.play().then(go,go);
-  setTimeout(go,2500);                              // por si el navegador tarda
-  clearTimeout(vTimer); vTimer=setTimeout(()=>showVideo(vIdx+1),VIDEO_MS);
+  if(vid.classList.contains("on")){ vid.classList.remove("on"); setTimeout(load,FADE_MS); }   // 1) fundido de salida
+  else load();
 }
-function stopVideos(){ vSwap++; clearTimeout(vTimer); vids.forEach(v=>{ v.pause(); v.classList.remove("on"); }); }
+function stopVideos(){ vSwap++; clearTimeout(vTimer); vid.pause(); vid.classList.remove("on"); vid.removeAttribute("src"); vid.load(); }
 let uiTimer, toastTimer;
 function stageOpen(){ return stage.classList.contains("open"); }
 function stageUI(){ stage.classList.add("ui"); clearTimeout(uiTimer); uiTimer=setTimeout(()=>stage.classList.remove("ui"),4500); }
